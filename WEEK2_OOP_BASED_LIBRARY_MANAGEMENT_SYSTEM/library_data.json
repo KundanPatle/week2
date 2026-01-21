@@ -1,0 +1,40 @@
+{
+    "books": [
+        {
+            "type": "PhysicalBook",
+            "book_id": "001",
+            "title": "Slime Diaries",
+            "author": "T .S KEN",
+            "is_borrowed": false,
+            "shelf_no": "A"
+        },
+        {
+            "type": "EBook",
+            "book_id": "007",
+            "title": "1982",
+            "author": "George Orwell",
+            "is_borrowed": false,
+            "file_size": "20"
+        },
+        {
+            "type": "PhysicalBook",
+            "book_id": "02",
+            "title": "1982",
+            "author": "George Orwell",
+            "is_borrowed": false,
+            "shelf_no": "A"
+        }
+    ],
+    "users": [
+        {
+            "user_id": "72",
+            "name": "Kundan",
+            "borrowed_books": []
+        },
+        {
+            "user_id": "77",
+            "name": "Kundan Patle",
+            "borrowed_books": []
+        }
+    ]
+}
